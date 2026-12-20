@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T10:30:52Z",
+  "generatedAt": "2026-12-20T10:40:52Z",
   "components": {
     "driver-app": {
-      "lastRobotCheckAt": "2026-12-20T10:16:00.000Z",
+      "lastRobotCheckAt": "2026-12-20T10:31:00.000Z",
       "staleAfterMinutes": 30
     },
     "public-api": {
-      "lastRobotCheckAt": "2026-12-20T10:16:00.000Z",
+      "lastRobotCheckAt": "2026-12-20T10:33:00.000Z",
       "staleAfterMinutes": 60
     },
     "route-planning": {
-      "lastRobotCheckAt": "2026-12-20T10:30:00.000Z",
+      "lastRobotCheckAt": "2026-12-20T10:40:00.000Z",
       "staleAfterMinutes": 20
     },
     "sign-in": {
-      "lastRobotCheckAt": "2026-12-20T10:16:00.000Z",
+      "lastRobotCheckAt": "2026-12-20T10:31:00.000Z",
       "staleAfterMinutes": 120
     },
     "telematics-ingest": {
-      "lastRobotCheckAt": "2026-12-20T10:30:00.000Z",
+      "lastRobotCheckAt": "2026-12-20T10:40:00.000Z",
       "staleAfterMinutes": 20
     },
     "web-app": {
