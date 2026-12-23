@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T01:37:39.000Z",
+  "generatedAt": "2026-12-23T01:47:38.000Z",
   "banner": {
-    "kind": "degraded",
-    "titleEn": "Degraded performance"
+    "kind": "operational",
+    "titleEn": "All systems operational"
   },
   "components": [
     {
@@ -52,7 +52,7 @@
       "id": "route-planning",
       "name": "Route planning and ETAs",
       "basisMode": "robot",
-      "state": "degraded",
+      "state": "operational",
       "freshness": "fresh"
     }
   ],
