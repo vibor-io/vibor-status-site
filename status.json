@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T17:49:49.000Z",
+  "generatedAt": "2026-12-24T18:03:37.000Z",
   "banner": {
-    "kind": "monitoring_delayed",
-    "titleEn": "Monitoring data delayed"
+    "kind": "operational",
+    "titleEn": "All systems operational"
   },
   "components": [
     {
@@ -17,8 +17,8 @@
       "id": "driver-app",
       "name": "Driver app (sync)",
       "basisMode": "incident",
-      "state": "unknown",
-      "freshness": "stale"
+      "state": "operational",
+      "freshness": "fresh"
     },
     {
       "id": "sign-in",
