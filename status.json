@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T17:43:47.000Z",
+  "generatedAt": "2026-12-24T17:49:49.000Z",
   "banner": {
     "kind": "monitoring_delayed",
     "titleEn": "Monitoring data delayed"
@@ -39,14 +39,7 @@
       "name": "Telematics (live vehicle data)",
       "basisMode": "robot",
       "state": "operational",
-      "freshness": "fresh",
-      "parts": [
-        {
-          "id": "geotab",
-          "name": "Geotab",
-          "state": "operational"
-        }
-      ]
+      "freshness": "fresh"
     },
     {
       "id": "route-planning",
