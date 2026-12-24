@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T01:43:07.000Z",
+  "generatedAt": "2026-12-24T02:08:07.000Z",
   "banner": {
-    "kind": "partial_outage",
-    "titleEn": "Partial outage"
+    "kind": "operational",
+    "titleEn": "All systems operational"
   },
   "components": [
     {
@@ -52,7 +52,7 @@
       "id": "route-planning",
       "name": "Route planning and ETAs",
       "basisMode": "robot",
-      "state": "partial_outage",
+      "state": "operational",
       "freshness": "fresh"
     }
   ],
