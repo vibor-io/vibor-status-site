@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T18:03:37.000Z",
+  "generatedAt": "2026-12-24T18:08:13.000Z",
   "banner": {
     "kind": "operational",
     "titleEn": "All systems operational"
@@ -39,7 +39,14 @@
       "name": "Telematics (live vehicle data)",
       "basisMode": "robot",
       "state": "operational",
-      "freshness": "fresh"
+      "freshness": "fresh",
+      "parts": [
+        {
+          "id": "geotab",
+          "name": "Geotab",
+          "state": "operational"
+        }
+      ]
     },
     {
       "id": "route-planning",

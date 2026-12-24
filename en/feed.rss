@@ -6,7 +6,7 @@
     <atom:link href="https://status.vibor.io/en/feed.rss" rel="self" type="application/rss+xml"/>
     <description>Live status of the VIBOR platform: web app, driver app, sign-in, API and more.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:03:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:08:13 GMT</lastBuildDate>
     <item>
       <title>Maintenance cancelled: Test: break-glass maintenance notice</title>
       <link>https://status.vibor.io/en/</link>
