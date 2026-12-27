@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>https://status.vibor.io/en/</id>
+  <title>VIBOR status updates</title>
+  <link href="https://status.vibor.io/en/"/>
+  <link rel="self" type="application/atom+xml" href="https://status.vibor.io/en/feed.atom"/>
+  <updated>2026-12-08T23:26:08Z</updated>
+  <author><name>VIBOR</name></author>
+  <entry>
+    <id>https://status.vibor.io/maintenance/test-break-glass-1209#cancelled</id>
+    <title>Maintenance cancelled: Test: break-glass maintenance notice</title>
+    <link href="https://status.vibor.io/en/"/>
+    <updated>2026-12-08T23:26:08Z</updated>
+    <content type="text">Thu 10 Dec, 05:00 to 05:15 UTC</content>
+  </entry>
+  <entry>
+    <id>https://status.vibor.io/maintenance/test-break-glass-1209</id>
+    <title>Maintenance: Test: break-glass maintenance notice</title>
+    <link href="https://status.vibor.io/en/"/>
+    <updated>2026-12-08T23:21:19Z</updated>
+    <content type="text">Thu 10 Dec, 05:00 to 05:15 UTC
+
+This is a test of the status page (break-glass path). No action needed.
+
+Affected: Web app</content>
+  </entry>
+</feed>

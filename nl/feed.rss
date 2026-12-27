@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>VIBOR-statusupdates</title>
+    <link>https://status.vibor.io/nl/</link>
+    <atom:link href="https://status.vibor.io/nl/feed.rss" rel="self" type="application/rss+xml"/>
+    <description>Actuele status van het VIBOR-platform: webapp, chauffeursapp, aanmelden, API en meer.</description>
+    <language>nl</language>
+    <lastBuildDate>Sun, 27 Dec 2026 09:08:24 GMT</lastBuildDate>
+    <item>
+      <title>Onderhoud geannuleerd: Test: break-glass maintenance notice</title>
+      <link>https://status.vibor.io/nl/</link>
+      <guid isPermaLink="false">https://status.vibor.io/maintenance/test-break-glass-1209#cancelled</guid>
+      <pubDate>Tue, 08 Dec 2026 23:26:08 GMT</pubDate>
+      <description>do 10 dec, 05:00 tot 05:15 UTC</description>
+    </item>
+    <item>
+      <title>Onderhoud: Test: break-glass maintenance notice</title>
+      <link>https://status.vibor.io/nl/</link>
+      <guid isPermaLink="false">https://status.vibor.io/maintenance/test-break-glass-1209</guid>
+      <pubDate>Tue, 08 Dec 2026 23:21:19 GMT</pubDate>
+      <description>do 10 dec, 05:00 tot 05:15 UTC
+
+Dit is een test van de statuspagina (noodpad). Je hoeft niets te doen.
+
+Getroffen: Webapp</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="nl">
+  <id>https://status.vibor.io/nl/</id>
+  <title>VIBOR-statusupdates</title>
+  <link href="https://status.vibor.io/nl/"/>
+  <link rel="self" type="application/atom+xml" href="https://status.vibor.io/nl/feed.atom"/>
+  <updated>2026-12-08T23:26:08Z</updated>
+  <author><name>VIBOR</name></author>
+  <entry>
+    <id>https://status.vibor.io/maintenance/test-break-glass-1209#cancelled</id>
+    <title>Onderhoud geannuleerd: Test: break-glass maintenance notice</title>
+    <link href="https://status.vibor.io/nl/"/>
+    <updated>2026-12-08T23:26:08Z</updated>
+    <content type="text">do 10 dec, 05:00 tot 05:15 UTC</content>
+  </entry>
+  <entry>
+    <id>https://status.vibor.io/maintenance/test-break-glass-1209</id>
+    <title>Onderhoud: Test: break-glass maintenance notice</title>
+    <link href="https://status.vibor.io/nl/"/>
+    <updated>2026-12-08T23:21:19Z</updated>
+    <content type="text">do 10 dec, 05:00 tot 05:15 UTC
+
+Dit is een test van de statuspagina (noodpad). Je hoeft niets te doen.
+
+Getroffen: Webapp</content>
+  </entry>
+</feed>
